@@ -1,29 +1,34 @@
-# Stroke Prediction Project
+# Stroke Prediction System
 
-## Description
-This project predicts whether a patient is likely to have a stroke using Machine Learning.
+A Machine Learning web application that predicts the risk of stroke using a Random Forest Pipeline and Streamlit.
 
-## Dataset
-Stroke Prediction Dataset from Kaggle.
+## Features
+- Predicts stroke risk based on patient information.
+- Uses a trained Random Forest model.
+- Built with Scikit-learn Pipeline.
+- Interactive web interface using Streamlit.
 
 ## Technologies Used
 - Python
-- Pandas
-- NumPy
-- Seaborn
-- Matplotlib
-- math
 - Scikit-learn
+- Pandas
 - Streamlit
+- Joblib
 
-## Machine Learning Model
-LinearRegression
-tree
-Random Forest Classifier
+## Project Structure
+```
+ML-project/
+│── app.py
+│── stroke_pipeline.pkl
+│── Final_Project.ipynb
+│── Stroke Prediction.csv
+│── requirements.txt
+│── README.md
+```
 
-## How to Run
-1. Install requirements:
+## Run the Project
+
+```bash
 pip install -r requirements.txt
-
-2. Run the application:
 streamlit run app.py
+```
